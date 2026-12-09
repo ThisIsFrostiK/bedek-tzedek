@@ -25,6 +25,8 @@
 </head>
 <body data-bs-spy="scroll" data-bs-target="#sideNav" data-bs-root-margin="0px 0px -55%">
 
+  <a href="#main" class="skip-link">דלג לתוכן הראשי</a>
+
   <!-- ===================== MOBILE TOP BAR ===================== -->
   <header class="topbar d-lg-none sticky-top">
     <div class="container-fluid d-flex align-items-center justify-content-between">
@@ -36,7 +38,7 @@
           <span class="theme-switch__track"><span class="theme-switch__stars"></span><span class="theme-switch__thumb"></span></span>
         </button>
         <button class="btn btn-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar" aria-label="פתיחת תפריט">
-          <i class="bi bi-list"></i>
+          <i class="bi bi-list" aria-hidden="true"></i>
         </button>
       </div>
     </div>
@@ -60,12 +62,12 @@
 
             <nav id="sideNav" class="nav flex-column side-nav" aria-label="ניווט ראשי">
               <span class="side-nav__indicator" aria-hidden="true"></span>
-              <a class="nav-link active" href="#home"><i class="bi bi-house-door"></i><span>ראשי</span></a>
-              <a class="nav-link" href="#about"><i class="bi bi-info-circle"></i><span>אודות</span></a>
-              <a class="nav-link" href="#process"><i class="bi bi-signpost-split"></i><span>איך זה עובד</span></a>
-              <a class="nav-link" href="#team"><i class="bi bi-people"></i><span>הצוות</span></a>
-              <a class="nav-link" href="#testimonials"><i class="bi bi-chat-quote"></i><span>לקוחות ממליצים</span></a>
-              <a class="nav-link" href="#contact"><i class="bi bi-envelope"></i><span>צור קשר</span></a>
+              <a class="nav-link active" href="#home"><i class="bi bi-house-door" aria-hidden="true"></i><span>ראשי</span></a>
+              <a class="nav-link" href="#about"><i class="bi bi-info-circle" aria-hidden="true"></i><span>אודות</span></a>
+              <a class="nav-link" href="#process"><i class="bi bi-signpost-split" aria-hidden="true"></i><span>איך זה עובד</span></a>
+              <a class="nav-link" href="#team"><i class="bi bi-people" aria-hidden="true"></i><span>הצוות</span></a>
+              <a class="nav-link" href="#testimonials"><i class="bi bi-chat-quote" aria-hidden="true"></i><span>לקוחות ממליצים</span></a>
+              <a class="nav-link" href="#contact"><i class="bi bi-envelope" aria-hidden="true"></i><span>צור קשר</span></a>
             </nav>
 
             <div class="sidebar-footer">
@@ -76,7 +78,7 @@
                 </button>
               </div>
               <a href="tel:03-0000000" class="btn btn-brand w-100">
-                <i class="bi bi-telephone"></i> <span class="ltr">03-000-0000</span>
+                <i class="bi bi-telephone" aria-hidden="true"></i> <span class="ltr">03-000-0000</span>
               </a>
             </div>
           </div>
@@ -85,7 +87,7 @@
     </aside>
 
     <!-- ===================== MAIN ===================== -->
-    <main class="main flex-grow-1">
+    <main id="main" class="main flex-grow-1" tabindex="-1">
 
       <!-- HERO -->
       <section id="home" class="hero">
@@ -109,26 +111,26 @@
             <div class="col-lg-5">
               <div class="check-card reveal">
                 <div class="d-flex align-items-center gap-2 mb-3">
-                  <span class="check-card__icon"><i class="bi bi-clipboard2-check"></i></span>
+                  <span class="check-card__icon"><i class="bi bi-clipboard2-check" aria-hidden="true"></i></span>
                   <h2 class="h5 mb-0">מה אנחנו בודקים?</h2>
                 </div>
                 <ul class="check-list">
-                  <li><i class="bi bi-check-circle-fill"></i> רטיבות, איטום ועובש</li>
-                  <li><i class="bi bi-check-circle-fill"></i> סדקים בקירות ובתקרות</li>
-                  <li><i class="bi bi-check-circle-fill"></i> ריצוף, חיפוי ושיפועים</li>
-                  <li><i class="bi bi-check-circle-fill"></i> אינסטלציה וחשמל</li>
-                  <li><i class="bi bi-check-circle-fill"></i> חלונות, דלתות ומעקות</li>
-                  <li><i class="bi bi-check-circle-fill"></i> התאמה למפרט ולתקנים</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> רטיבות, איטום ועובש</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> סדקים בקירות ובתקרות</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> ריצוף, חיפוי ושיפועים</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> אינסטלציה וחשמל</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> חלונות, דלתות ומעקות</li>
+                  <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> התאמה למפרט ולתקנים</li>
                 </ul>
               </div>
             </div>
           </div>
 
           <div class="row g-3 mt-4 stats reveal">
-            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="98%">0</span>+</div><div class="stat__label">דירות שנמסרות עם ליקויים</div></div></div>
-            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="37">0</span>%</div><div class="stat__label">ליקויים בממוצע בדירה חדשה</div></div></div>
-            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="80%">0</span></div><div class="stat__label">ליקויים שלא נראים לעין</div></div></div>
-            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="77%">0</span>+</div><div class="stat__label">ליקויי רטיבות ואיטום</div></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="98">0</span>%</div><div class="stat__label">דירות שנמסרות עם ליקויים</div></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="37">0</span></div><div class="stat__label">ליקויים בממוצע בדירה חדשה</div></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="80">0</span>%</div><div class="stat__label">ליקויים שלא נראים לעין</div></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><div class="stat__num"><span data-count="77">0</span>%</div><div class="stat__label">ליקויי רטיבות ואיטום</div></div></div>
           </div>
         </div>
       </section>
@@ -151,28 +153,28 @@
               <div class="row g-3">
                 <div class="col-sm-6 reveal">
                   <div class="feature">
-                    <span class="feature__icon"><i class="bi bi-search"></i></span>
+                    <span class="feature__icon"><i class="bi bi-search" aria-hidden="true"></i></span>
                     <h3 class="h5">בדיקה הנדסית</h3>
                     <p>טקסט לדוגמה: איתור ותיעוד מקצועי של כל הליקויים בנכס.</p>
                   </div>
                 </div>
                 <div class="col-sm-6 reveal">
                   <div class="feature">
-                    <span class="feature__icon"><i class="bi bi-file-earmark-text"></i></span>
+                    <span class="feature__icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
                     <h3 class="h5">חוות דעת ואומדן</h3>
                     <p>טקסט לדוגמה: הערכת עלות התיקון כבסיס לסכום התביעה.</p>
                   </div>
                 </div>
                 <div class="col-sm-6 reveal">
                   <div class="feature">
-                    <span class="feature__icon"><i class="bi bi-pencil-square"></i></span>
+                    <span class="feature__icon"><i class="bi bi-pencil-square" aria-hidden="true"></i></span>
                     <h3 class="h5">הכנת כתב תביעה</h3>
                     <p>טקסט לדוגמה: ניסוח מסודר, צירוף מסמכים והגשה במועד.</p>
                   </div>
                 </div>
                 <div class="col-sm-6 reveal">
                   <div class="feature">
-                    <span class="feature__icon"><i class="bi bi-bank"></i></span>
+                    <span class="feature__icon"><i class="bi bi-bank" aria-hidden="true"></i></span>
                     <h3 class="h5">ליווי עד הדיון</h3>
                     <p>טקסט לדוגמה: הכנה לדיון, סימולציה וזמינות לכל שאלה.</p>
                   </div>
@@ -193,16 +195,16 @@
           </div>
           <ol class="row g-4 list-unstyled steps mt-2">
             <li class="col-md-6 col-xl-3 reveal">
-              <div class="step"><span class="step__num">01</span><h3 class="h5">שיחת היכרות</h3><p>טקסט לדוגמה: נשמע על הנכס והליקויים ונבדוק אם התיק מתאים לתביעה קטנה.</p></div>
+              <div class="step"><span class="step__num" aria-hidden="true">01</span><h3 class="h5">שיחת היכרות</h3><p>טקסט לדוגמה: נשמע על הנכס והליקויים ונבדוק אם התיק מתאים לתביעה קטנה.</p></div>
             </li>
             <li class="col-md-6 col-xl-3 reveal">
-              <div class="step"><span class="step__num">02</span><h3 class="h5">בדיקה בנכס</h3><p>טקסט לדוגמה: מהנדס מטעמנו בודק, מצלם ומפיק חוות דעת מפורטת.</p></div>
+              <div class="step"><span class="step__num" aria-hidden="true">02</span><h3 class="h5">בדיקה בנכס</h3><p>טקסט לדוגמה: מהנדס מטעמנו בודק, מצלם ומפיק חוות דעת מפורטת.</p></div>
             </li>
             <li class="col-md-6 col-xl-3 reveal">
-              <div class="step"><span class="step__num">03</span><h3 class="h5">הגשת התביעה</h3><p>טקסט לדוגמה: נכין יחד את כתב התביעה ונוודא שכל הנספחים במקומם.</p></div>
+              <div class="step"><span class="step__num" aria-hidden="true">03</span><h3 class="h5">הגשת התביעה</h3><p>טקסט לדוגמה: נכין יחד את כתב התביעה ונוודא שכל הנספחים במקומם.</p></div>
             </li>
             <li class="col-md-6 col-xl-3 reveal">
-              <div class="step"><span class="step__num">04</span><h3 class="h5">הכנה לדיון</h3><p>טקסט לדוגמה: תרגול, תשובות לשאלות צפויות וליווי צמוד עד פסק הדין.</p></div>
+              <div class="step"><span class="step__num" aria-hidden="true">04</span><h3 class="h5">הכנה לדיון</h3><p>טקסט לדוגמה: תרגול, תשובות לשאלות צפויות וליווי צמוד עד פסק הדין.</p></div>
             </li>
           </ol>
         </div>
@@ -224,8 +226,8 @@
                 <p class="member__role">מייסד ומנהל תיקים</p>
                 <p class="member__bio">טקסט לדוגמה: ניסיון רב בליווי רוכשי דירות מול קבלנים.</p>
                 <ul class="member__contact">
-                  <li><i class="bi bi-telephone"></i><a href="tel:050-000-0001" class="ltr">050-000-0001</a></li>
-                  <li><i class="bi bi-envelope"></i><a href="mailto:israel@example.com" class="ltr">israel@example.com</a></li>
+                  <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:050-000-0001" class="ltr">050-000-0001</a></li>
+                  <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:israel@example.com" class="ltr">israel@example.com</a></li>
                 </ul>
               </article>
             </div>
@@ -236,8 +238,8 @@
                 <p class="member__role">מהנדסת בניין · בודקת מוסמכת</p>
                 <p class="member__bio">טקסט לדוגמה: מומחית לאיטום, רטיבות ושלד.</p>
                 <ul class="member__contact">
-                  <li><i class="bi bi-telephone"></i><a href="tel:050-000-0002" class="ltr">050-000-0002</a></li>
-                  <li><i class="bi bi-envelope"></i><a href="mailto:dana@example.com" class="ltr">dana@example.com</a></li>
+                  <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:050-000-0002" class="ltr">050-000-0002</a></li>
+                  <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:dana@example.com" class="ltr">dana@example.com</a></li>
                 </ul>
               </article>
             </div>
@@ -248,8 +250,8 @@
                 <p class="member__role">יועץ משפטי</p>
                 <p class="member__bio">טקסט לדוגמה: מכין את הלקוחות לדיון ומנסח את כתבי התביעה.</p>
                 <ul class="member__contact">
-                  <li><i class="bi bi-telephone"></i><a href="tel:050-000-0003" class="ltr">050-000-0003</a></li>
-                  <li><i class="bi bi-envelope"></i><a href="mailto:yossi@example.com" class="ltr">yossi@example.com</a></li>
+                  <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:050-000-0003" class="ltr">050-000-0003</a></li>
+                  <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:yossi@example.com" class="ltr">yossi@example.com</a></li>
                 </ul>
               </article>
             </div>
@@ -260,8 +262,8 @@
                 <p class="member__role">רכזת לקוחות</p>
                 <p class="member__bio">טקסט לדוגמה: הכתובת שלכם לכל שאלה לאורך התהליך.</p>
                 <ul class="member__contact">
-                  <li><i class="bi bi-telephone"></i><a href="tel:050-000-0004" class="ltr">050-000-0004</a></li>
-                  <li><i class="bi bi-envelope"></i><a href="mailto:michal@example.com" class="ltr">michal@example.com</a></li>
+                  <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:050-000-0004" class="ltr">050-000-0004</a></li>
+                  <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:michal@example.com" class="ltr">michal@example.com</a></li>
                 </ul>
               </article>
             </div>
@@ -279,23 +281,23 @@
           <div class="row g-4 mt-1">
             <div class="col-md-6 col-xl-4 reveal">
               <figure class="quote">
-                <div class="quote__stars" aria-label="5 מתוך 5 כוכבים"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <div class="quote__stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
                 <blockquote>"טקסט לדוגמה: אחרי חודשים של התכתבויות עם הקבלן בלי תוצאה, הצוות עזר לנו לבנות תיק מסודר. הגענו לדיון רגועים ובטוחים."</blockquote>
-                <figcaption><span class="quote__avatar">ר״ש</span><span><strong>רונית ש.</strong><small>דירה חדשה, עיר לדוגמה</small></span></figcaption>
+                <figcaption><span class="quote__avatar" aria-hidden="true">ר״ש</span><span><strong>רונית ש.</strong><small>דירה חדשה, עיר לדוגמה</small></span></figcaption>
               </figure>
             </div>
             <div class="col-md-6 col-xl-4 reveal">
               <figure class="quote">
-                <div class="quote__stars" aria-label="5 מתוך 5 כוכבים"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <div class="quote__stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
                 <blockquote>"טקסט לדוגמה: חוות הדעת ההנדסית הייתה מפורטת ומקצועית, וכל שלב הוסבר לנו בסבלנות. ממליצים בחום."</blockquote>
-                <figcaption><span class="quote__avatar">א״ב</span><span><strong>אבי ב.</strong><small>בית פרטי, יישוב לדוגמה</small></span></figcaption>
+                <figcaption><span class="quote__avatar" aria-hidden="true">א״ב</span><span><strong>אבי ב.</strong><small>בית פרטי, יישוב לדוגמה</small></span></figcaption>
               </figure>
             </div>
             <div class="col-md-12 col-xl-4 reveal">
               <figure class="quote">
-                <div class="quote__stars" aria-label="5 מתוך 5 כוכבים"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <div class="quote__stars" role="img" aria-label="דירוג 5 מתוך 5 כוכבים"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i></div>
                 <blockquote>"טקסט לדוגמה: לא האמנו שנוכל להתמודד לבד בבית המשפט. עם ההכנה שקיבלנו – הכול היה ברור ופשוט."</blockquote>
-                <figcaption><span class="quote__avatar">נ״ג</span><span><strong>נועה ג.</strong><small>דירת גן, עיר לדוגמה</small></span></figcaption>
+                <figcaption><span class="quote__avatar" aria-hidden="true">נ״ג</span><span><strong>נועה ג.</strong><small>דירת גן, עיר לדוגמה</small></span></figcaption>
               </figure>
             </div>
           </div>
@@ -311,31 +313,32 @@
               <h2 class="section-title reveal">בואו נבדוק את התיק שלכם</h2>
               <p class="text-muted-2 fs-5 reveal">טקסט לדוגמה: השאירו פרטים ונחזור אליכם תוך יום עסקים לשיחת היכרות ללא התחייבות.</p>
               <ul class="info-list reveal">
-                <li><span class="info-list__icon"><i class="bi bi-telephone"></i></span><span><small>טלפון</small><a href="tel:03-0000000" class="ltr">03-000-0000</a></span></li>
-                <li><span class="info-list__icon"><i class="bi bi-envelope"></i></span><span><small>אימייל</small><a href="mailto:info@example.com" class="ltr">info@example.com</a></span></li>
-                <li><span class="info-list__icon"><i class="bi bi-whatsapp"></i></span><span><small>וואטסאפ</small><a href="https://wa.me/972500000000" target="_blank" rel="noopener" class="ltr">050-000-0000</a></span></li>
-                <li><span class="info-list__icon"><i class="bi bi-geo-alt"></i></span><span><small>כתובת</small><strong>רחוב לדוגמה 1, עיר לדוגמה</strong></span></li>
-                <li><span class="info-list__icon"><i class="bi bi-clock"></i></span><span><small>שעות פעילות</small><strong>א׳–ה׳, 09:00–18:00</strong></span></li>
+                <li><span class="info-list__icon"><i class="bi bi-telephone" aria-hidden="true"></i></span><span><small>טלפון</small><a href="tel:03-0000000" class="ltr">03-000-0000</a></span></li>
+                <li><span class="info-list__icon"><i class="bi bi-envelope" aria-hidden="true"></i></span><span><small>אימייל</small><a href="mailto:info@example.com" class="ltr">info@example.com</a></span></li>
+                <li><span class="info-list__icon"><i class="bi bi-whatsapp" aria-hidden="true"></i></span><span><small>וואטסאפ</small><a href="https://wa.me/972500000000" target="_blank" rel="noopener" class="ltr">050-000-0000</a><span class="visually-hidden"> (נפתח בחלון חדש)</span></span></li>
+                <li><span class="info-list__icon"><i class="bi bi-geo-alt" aria-hidden="true"></i></span><span><small>כתובת</small><strong>רחוב לדוגמה 1, עיר לדוגמה</strong></span></li>
+                <li><span class="info-list__icon"><i class="bi bi-clock" aria-hidden="true"></i></span><span><small>שעות פעילות</small><strong>א׳–ה׳, 09:00–18:00</strong></span></li>
               </ul>
             </div>
 
             <div class="col-lg-7 reveal">
-              <form id="contactForm" class="contact-card" novalidate>
+              <form id="contactForm" class="contact-card" novalidate aria-describedby="form-required-note">
+                <p class="form-note" id="form-required-note">שדות המסומנים ב-<span class="req" aria-hidden="true">*</span> הם שדות חובה.</p>
                 <div class="row g-3">
                   <div class="col-md-6">
-                    <label for="name" class="form-label">שם מלא <span class="req">*</span></label>
+                    <label for="name" class="form-label">שם מלא <span class="req" aria-hidden="true">*</span></label>
                     <input type="text" class="form-control" id="name" name="name" autocomplete="name" placeholder="ישראל ישראלי" minlength="2" required />
-                    <div class="invalid-feedback">נא להזין שם מלא.</div>
+                    <div class="invalid-feedback" id="name-error">נא להזין שם מלא.</div>
                   </div>
                   <div class="col-md-6">
-                    <label for="phone" class="form-label">טלפון <span class="req">*</span></label>
+                    <label for="phone" class="form-label">טלפון <span class="req" aria-hidden="true">*</span></label>
                     <input type="tel" class="form-control" id="phone" name="phone" autocomplete="tel" placeholder="050-0000000" pattern="0[0-9]{1,2}-?[0-9]{7}" required />
-                    <div class="invalid-feedback">נא להזין מספר טלפון תקין.</div>
+                    <div class="invalid-feedback" id="phone-error">נא להזין מספר טלפון תקין.</div>
                   </div>
                   <div class="col-md-6">
                     <label for="email" class="form-label">אימייל</label>
                     <input type="email" class="form-control" id="email" name="email" autocomplete="email" placeholder="name@example.com" />
-                    <div class="invalid-feedback">כתובת האימייל אינה תקינה.</div>
+                    <div class="invalid-feedback" id="email-error">כתובת האימייל אינה תקינה.</div>
                   </div>
                   <div class="col-md-6">
                     <label for="propertyType" class="form-label">סוג הנכס</label>
@@ -348,15 +351,15 @@
                     </select>
                   </div>
                   <div class="col-12">
-                    <label for="message" class="form-label">תיאור הליקויים <span class="req">*</span></label>
+                    <label for="message" class="form-label">תיאור הליקויים <span class="req" aria-hidden="true">*</span></label>
                     <textarea class="form-control" id="message" name="message" rows="5" minlength="10" placeholder="לדוגמה: רטיבות בקיר הסלון, סדקים בריצוף, חלון שאינו נסגר..." required></textarea>
-                    <div class="invalid-feedback">נא לתאר את הליקויים (לפחות 10 תווים).</div>
+                    <div class="invalid-feedback" id="message-error">נא לתאר את הליקויים (לפחות 10 תווים).</div>
                   </div>
                   <div class="col-12">
                     <div class="form-check">
                       <input class="form-check-input" type="checkbox" id="consent" name="consent" required />
-                      <label class="form-check-label" for="consent">אני מאשר/ת יצירת קשר בנוגע לפנייה שלי <span class="req">*</span></label>
-                      <div class="invalid-feedback">יש לאשר יצירת קשר.</div>
+                      <label class="form-check-label" for="consent">אני מאשר/ת יצירת קשר בנוגע לפנייה שלי <span class="req" aria-hidden="true">*</span></label>
+                      <div class="invalid-feedback" id="consent-error">יש לאשר יצירת קשר.</div>
                     </div>
                   </div>
                   <div class="col-12">
@@ -367,7 +370,7 @@
                   </div>
                 </div>
                 <div id="formSuccess" class="alert alert-success d-flex align-items-center gap-2 mt-3 mb-0 d-none" role="status">
-                  <i class="bi bi-check-circle-fill"></i>
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
                   <span>תודה! הפנייה התקבלה ונחזור אליכם בהקדם.</span>
                 </div>
               </form>
@@ -379,10 +382,234 @@
       <footer class="site-footer">
         <div class="container-xl d-flex flex-column flex-md-row gap-2 justify-content-between align-items-center">
           <span>© <span id="year"></span> בדק צדק. כל הזכויות שמורות.</span>
-          <span>המידע באתר אינו מהווה ייעוץ משפטי.</span>
+          <div class="d-flex flex-column flex-md-row align-items-center gap-2 gap-md-3">
+            <span>המידע באתר אינו מהווה ייעוץ משפטי.</span>
+            <button type="button" class="footer-link" data-bs-toggle="modal" data-bs-target="#faqModal">
+              <i class="bi bi-question-circle" aria-hidden="true"></i> שאלות נפוצות
+            </button>
+            <button type="button" class="footer-link" data-bs-toggle="modal" data-bs-target="#a11yStatement">
+              <i class="bi bi-universal-access" aria-hidden="true"></i> הצהרת נגישות
+            </button>
+            <button type="button" class="footer-link" data-bs-toggle="modal" data-bs-target="#termsModal">
+              <i class="bi bi-file-earmark-text" aria-hidden="true"></i> תנאי שימוש
+            </button>
+          </div>
         </div>
       </footer>
     </main>
+  </div>
+
+  <!-- ===================== FAQ MODAL ===================== -->
+  <div class="modal fade" id="faqModal" tabindex="-1" aria-labelledby="faqModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content terms-modal">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="faqModalLabel"><i class="bi bi-question-circle" aria-hidden="true"></i> שאלות נפוצות</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="סגירה"></button>
+        </div>
+        <div class="modal-body">
+          <div class="accordion faq-accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">האם כל ליקוי בנייה מתאים לתביעה קטנה?</button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">טקסט לדוגמה: בית המשפט לתביעות קטנות מתאים לתביעות עד תקרה מסוימת הקבועה בחוק. בשיחת ההיכרות נבדוק יחד אם התיק שלכם מתאים להליך זה או שעדיף מסלול אחר.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">כמה זמן יש לי להגיש תביעה על ליקויים?</button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">טקסט לדוגמה: חוק המכר (דירות) קובע תקופות בדק ואחריות שונות לסוגי ליקויים שונים. מומלץ לפעול מוקדם ככל האפשר – נסביר לכם מה התקופות הרלוונטיות למקרה שלכם.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">האם אני צריך עורך דין?</button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">טקסט לדוגמה: בתביעות קטנות הצדדים מייצגים את עצמם בדרך כלל. התפקיד שלנו הוא להכין אתכם היטב – מחוות הדעת ההנדסית ועד ההופעה בדיון.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">כמה עולה השירות?</button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">טקסט לדוגמה: הבדיקה הראשונית ללא עלות. לאחר מכן נציג לכם הצעת מחיר שקופה בהתאם להיקף הנכס והליקויים.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">מה צריך להכין לפני הבדיקה בנכס?</button>
+              </h3>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">טקסט לדוגמה: חוזה הרכישה, המפרט הטכני, פרוטוקול המסירה ותמונות של הליקויים אם יש. אם חסר משהו – נעזור לכם להשיג אותו.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">כמה זמן נמשך כל התהליך?</button>
+              </h3>
+              <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">טקסט לדוגמה: מהבדיקה ועד הגשת התביעה בדרך כלל מספר שבועות. מועד הדיון נקבע על ידי בית המשפט ומשתנה מאזור לאזור.</div>
+              </div>
+            </div>
+          </div>
+          <p class="faq-more mb-0">לא מצאתם תשובה? <a href="#contact" data-modal-jump>כתבו לנו</a> או <a href="https://wa.me/972500000000" target="_blank" rel="noopener">שלחו הודעה בוואטסאפ<span class="visually-hidden"> (נפתח בחלון חדש)</span></a>.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-brand" data-bs-dismiss="modal">סגירה</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING WHATSAPP BUTTON ===================== -->
+  <a href="https://wa.me/972500000000?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%9C%D7%99%D7%A7%D7%95%D7%99%D7%99%20%D7%91%D7%A0%D7%99%D7%99%D7%94"
+     class="wa-float" target="_blank" rel="noopener" aria-label="שליחת הודעה בוואטסאפ (נפתח בחלון חדש)">
+    <span class="wa-float__icon"><i class="bi bi-whatsapp" aria-hidden="true"></i></span>
+    <span class="wa-float__label">דברו איתנו בוואטסאפ</span>
+  </a>
+
+  <!-- ===================== ACCESSIBILITY BUTTON + PANEL ===================== -->
+  <button type="button" class="a11y-fab" data-bs-toggle="offcanvas" data-bs-target="#a11yPanel" aria-controls="a11yPanel" aria-label="תפריט נגישות">
+    <i class="bi bi-universal-access-circle" aria-hidden="true"></i>
+  </button>
+
+  <div class="offcanvas offcanvas-end a11y-panel" tabindex="-1" id="a11yPanel" aria-labelledby="a11yPanelLabel">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title h5" id="a11yPanelLabel"><i class="bi bi-universal-access-circle" aria-hidden="true"></i> התאמות נגישות</h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="סגירת תפריט הנגישות"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="a11y-group" role="group" aria-labelledby="a11ySizeLabel">
+        <span class="a11y-group__title" id="a11ySizeLabel">גודל טקסט</span>
+        <div class="a11y-size">
+          <button type="button" class="a11y-size__btn" data-a11y-size="-1" aria-label="הקטנת טקסט"><i class="bi bi-dash-lg" aria-hidden="true"></i></button>
+          <output class="a11y-size__value" data-a11y-size-value aria-live="polite">100%</output>
+          <button type="button" class="a11y-size__btn" data-a11y-size="1" aria-label="הגדלת טקסט"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div class="a11y-group">
+        <span class="a11y-group__title">תצוגה</span>
+        <div class="a11y-grid">
+            <button type="button" class="a11y-tile" data-a11y-toggle="contrast" aria-pressed="false">
+              <i class="bi bi-circle-half" aria-hidden="true"></i><span>ניגודיות גבוהה</span>
+            </button>
+            <button type="button" class="a11y-tile" data-a11y-toggle="gray" aria-pressed="false">
+              <i class="bi bi-droplet-half" aria-hidden="true"></i><span>גווני אפור</span>
+            </button>
+            <button type="button" class="a11y-tile" data-a11y-toggle="links" aria-pressed="false">
+              <i class="bi bi-link-45deg" aria-hidden="true"></i><span>הדגשת קישורים</span>
+            </button>
+            <button type="button" class="a11y-tile" data-a11y-toggle="font" aria-pressed="false">
+              <i class="bi bi-fonts" aria-hidden="true"></i><span>גופן קריא</span>
+            </button>
+            <button type="button" class="a11y-tile" data-a11y-toggle="motion" aria-pressed="false">
+              <i class="bi bi-pause-circle" aria-hidden="true"></i><span>עצירת אנימציות</span>
+            </button>
+            <button type="button" class="a11y-tile" data-a11y-toggle="cursor" aria-pressed="false">
+              <i class="bi bi-cursor" aria-hidden="true"></i><span>סמן גדול</span>
+            </button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-outline-brand w-100" data-a11y-reset>
+        <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> איפוס הגדרות
+      </button>
+
+      <div class="a11y-panel__footer">
+        <button type="button" class="footer-link" data-open-modal="#a11yStatement">
+          <i class="bi bi-file-earmark-text" aria-hidden="true"></i> הצהרת נגישות
+        </button>
+        <p class="small mb-0">נתקלתם בבעיית נגישות? <a href="mailto:access@example.com" class="ltr">access@example.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== ACCESSIBILITY STATEMENT MODAL ===================== -->
+  <div class="modal fade" id="a11yStatement" tabindex="-1" aria-labelledby="a11yStatementLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content terms-modal">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="a11yStatementLabel"><i class="bi bi-universal-access" aria-hidden="true"></i> הצהרת נגישות</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="סגירה"></button>
+        </div>
+        <div class="modal-body">
+          <p class="terms-updated">עדכון אחרון: [תאריך לדוגמה]</p>
+
+          <h3 class="h6">מחויבות לנגישות</h3>
+          <p>טקסט לדוגמה: "בדק צדק" רואה חשיבות רבה במתן שירות שוויוני לכלל הלקוחות, ובכלל זה לאנשים עם מוגבלות. האתר הונגש בהתאם לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ולתקן הישראלי ת"י 5568 המבוסס על הנחיות WCAG 2.0 ברמה AA.</p>
+
+          <h3 class="h6">התאמות שבוצעו באתר</h3>
+          <ul class="terms-list">
+            <li>ניווט מלא באמצעות המקלדת, כולל קישור "דלג לתוכן הראשי" וסימון ברור של הרכיב הנבחר.</li>
+            <li>תמיכה בקוראי מסך: מבנה כותרות היררכי, טקסט חלופי לתמונות ותוויות לשדות הטופס.</li>
+            <li>ניגודיות צבעים העומדת בדרישות התקן, במצב בהיר ובמצב כהה.</li>
+            <li>הודעות שגיאה בטופס יצירת הקשר המקושרות לשדה הרלוונטי.</li>
+            <li>כיבוד הגדרת "הפחתת תנועה" של מערכת ההפעלה.</li>
+            <li>תפריט נגישות: הגדלת טקסט, ניגודיות גבוהה, גווני אפור, הדגשת קישורים, גופן קריא, עצירת אנימציות וסמן גדול.</li>
+          </ul>
+
+          <h3 class="h6">הסתייגות</h3>
+          <p>טקסט לדוגמה: אנו ממשיכים לפעול לשיפור נגישות האתר. ייתכן שחלקים מסוימים עדיין אינם נגישים במלואם. אם נתקלתם בקושי – נשמח לשמוע ולתקן.</p>
+
+          <h3 class="h6">רכז/ת נגישות</h3>
+          <ul class="terms-list mb-0">
+            <li>שם: [שם רכז/ת הנגישות]</li>
+            <li>טלפון: <a href="tel:03-0000000" class="ltr">03-000-0000</a></li>
+            <li>אימייל: <a href="mailto:access@example.com" class="ltr">access@example.com</a></li>
+            <li>כתובת: רחוב לדוגמה 1, עיר לדוגמה</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-brand" data-bs-dismiss="modal">סגירה</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== TERMS OF USE MODAL ===================== -->
+  <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content terms-modal">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="termsModalLabel"><i class="bi bi-file-earmark-text" aria-hidden="true"></i> תנאי שימוש</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="סגירה"></button>
+        </div>
+        <div class="modal-body">
+          <p class="terms-updated">עדכון אחרון: [תאריך לדוגמה]</p>
+
+          <h3 class="h6">1. כללי</h3>
+          <p>טקסט לדוגמה: השימוש באתר "בדק צדק" כפוף לתנאים המפורטים להלן. גלישה באתר ו/או שימוש בשירותיו מהווים הסכמה לתנאים אלה. אם אינכם מסכימים לתנאים, אנא הימנעו משימוש באתר.</p>
+
+          <h3 class="h6">2. אופי השירות</h3>
+          <p>טקסט לדוגמה: "בדק צדק" מסייעת לרוכשי דירות ובתים בבדיקת ליקויי בנייה ובהכנה להליך בבית המשפט לתביעות קטנות. המידע באתר הוא כללי בלבד ואינו מהווה ייעוץ משפטי או תחליף לייעוץ משפטי פרטני.</p>
+
+          <h3 class="h6">3. אחריות</h3>
+          <p>טקסט לדוגמה: אנו עושים מאמץ להציג מידע מדויק ועדכני, אך איננו מתחייבים לתוצאה של הליך משפטי כלשהו. ההחלטה על הגשת תביעה ואופן ניהולה היא באחריות הלקוח בלבד.</p>
+
+          <h3 class="h6">4. פרטיות ומידע אישי</h3>
+          <p>טקסט לדוגמה: פרטים שתמסרו בטופס יצירת הקשר ישמשו אך ורק לצורך חזרה אליכם וטיפול בפנייתכם, ולא יועברו לצד שלישי ללא הסכמתכם, אלא אם הדבר נדרש על פי דין.</p>
+
+          <h3 class="h6">5. קניין רוחני</h3>
+          <p>טקסט לדוגמה: כל התכנים באתר, לרבות טקסטים, עיצוב, לוגו ותמונות, שייכים ל"בדק צדק" ואין להעתיקם או לעשות בהם שימוש מסחרי ללא אישור מראש ובכתב.</p>
+
+          <h3 class="h6">6. שינויים בתנאים</h3>
+          <p>טקסט לדוגמה: אנו רשאים לעדכן תנאים אלה מעת לעת. הנוסח המחייב הוא הנוסח המופיע באתר במועד השימוש.</p>
+
+          <h3 class="h6">7. יצירת קשר</h3>
+          <p class="mb-0">טקסט לדוגמה: לשאלות בנוגע לתנאי השימוש ניתן לפנות אלינו בכתובת <a href="mailto:info@example.com" class="ltr">info@example.com</a>.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-brand" data-bs-dismiss="modal">הבנתי</button>
+        </div>
+      </div>
+    </div>
   </div>
 
 </body>
